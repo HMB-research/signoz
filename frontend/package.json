@@ -174,7 +174,7 @@
 		"@babel/preset-typescript": "^7.21.4",
 		"@commitlint/cli": "^16.3.0",
 		"@commitlint/config-conventional": "^16.2.4",
-		"@faker-js/faker": "9.3.0",
+		"@faker-js/faker": "10.5.0",
 		"@jest/globals": "^27.5.1",
 		"@testing-library/jest-dom": "5.16.5",
 		"@testing-library/react": "13.4.0",
